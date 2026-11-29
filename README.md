@@ -74,3 +74,7 @@ pwsh -NoProfile -File tools\test_product.ps1
 - 本專案基於 [MIT License](LICENSE) 授權開源。
 - 上游原始作者為 dean ([deancourse](https://github.com/deancourse/git-worktree-demo))。
 - 完整授權與版權聲明請見 [`NOTICE.md`](NOTICE.md)。
+
+---
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/SanHsien)
