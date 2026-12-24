@@ -1,8 +1,8 @@
 {
   "deferrals": {
     "ruff": {
-      "deferredLatest": "0.17.3",
-      "reason": "Ruff 0.17.3 has been reviewed: on Windows with Python 3.10-3.14, ruff E9/F, compileall and pytest (26 passed) all pass, and the existing >=0.16.9 range already allows installing 0.17.3. The floor is deliberately not raised, so that it is not used just to clear the freshness warning."
+      "deferredLatest": "0.17.8",
+      "reason": "Reviewed 2026-12-25: ruff 0.17.7 and 0.17.8 bring parser fixes and a changed default rule set; this repo selects E9,F explicitly, so the defaults do not apply. The full dev_check passes with ruff 0.17.8. The declared range already permits it, so the compatibility floor stays. Re-review when PyPI moves past 0.17.8."
     }
   }
 }
